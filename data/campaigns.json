@@ -1,0 +1,98 @@
+[
+  {
+    "id": "b45f7c48-2b8c-430c-8ce2-b05221141ee1",
+    "title": "Books for Rural Schools",
+    "category": "education",
+    "goalAmount": 500000,
+    "currency": "KZT",
+    "startDate": "2026-12-01",
+    "endDate": "2027-03-10",
+    "status": "active",
+    "createdAt": "2026-12-01T10:00:00.000Z",
+    "updatedAt": "2026-12-01T10:00:00.000Z"
+  },
+  {
+    "id": "ceec9662-5930-409d-851d-c8c74edda98a",
+    "title": "Winter Clothes Drive",
+    "category": "social",
+    "goalAmount": 300000,
+    "currency": "KZT",
+    "startDate": "2026-12-02",
+    "endDate": "2027-03-11",
+    "status": "active",
+    "createdAt": "2026-12-01T10:00:00.000Z",
+    "updatedAt": "2026-12-01T10:00:00.000Z"
+  },
+  {
+    "id": "9387410a-08a0-4eb4-8cc3-6c8546b1ed1a",
+    "title": "Plant 1000 Trees",
+    "category": "environment",
+    "goalAmount": 1200000,
+    "currency": "KZT",
+    "startDate": "2026-12-03",
+    "endDate": "2027-03-12",
+    "status": "planned",
+    "createdAt": "2026-12-01T10:00:00.000Z",
+    "updatedAt": "2026-12-01T10:00:00.000Z"
+  },
+  {
+    "id": "b015500f-9a07-419a-8c73-069d39ead8b7",
+    "title": "Shelter Food Fund",
+    "category": "animals",
+    "goalAmount": 2000,
+    "currency": "USD",
+    "startDate": "2026-12-04",
+    "endDate": "2027-03-13",
+    "status": "active",
+    "createdAt": "2026-12-01T10:00:00.000Z",
+    "updatedAt": "2026-12-01T10:00:00.000Z"
+  },
+  {
+    "id": "9112a6d1-c671-4d05-90f3-958c18fd8810",
+    "title": "Children Hospital Equipment",
+    "category": "health",
+    "goalAmount": 5000000,
+    "currency": "KZT",
+    "startDate": "2026-12-05",
+    "endDate": "2027-03-14",
+    "status": "active",
+    "createdAt": "2026-12-01T10:00:00.000Z",
+    "updatedAt": "2026-12-01T10:00:00.000Z"
+  },
+  {
+    "id": "32229ec8-ac40-4011-818a-0387ba035876",
+    "title": "Laptops for Students",
+    "category": "education",
+    "goalAmount": 3000,
+    "currency": "EUR",
+    "startDate": "2026-12-06",
+    "endDate": "2027-03-15",
+    "status": "planned",
+    "createdAt": "2026-12-01T10:00:00.000Z",
+    "updatedAt": "2026-12-01T10:00:00.000Z"
+  },
+  {
+    "id": "ca0aac9e-8efa-4f52-8f04-128f5ae4b8fc",
+    "title": "Clean Lake Weekend",
+    "category": "environment",
+    "goalAmount": 150000,
+    "currency": "KZT",
+    "startDate": "2026-12-07",
+    "endDate": "2027-03-16",
+    "status": "completed",
+    "createdAt": "2026-12-01T10:00:00.000Z",
+    "updatedAt": "2026-12-01T10:00:00.000Z"
+  },
+  {
+    "id": "b037e019-6dd8-4ba7-89df-c397d7955e3d",
+    "title": "Volunteer campaign by Ibrahim Zhumagali 253194",
+    "category": "social",
+    "goalAmount": 250000,
+    "currency": "KZT",
+    "startDate": "2026-12-08",
+    "endDate": "2027-03-17",
+    "status": "active",
+    "createdAt": "2026-12-01T10:00:00.000Z",
+    "updatedAt": "2026-12-01T10:00:00.000Z"
+  }
+]
