@@ -1,0 +1,16 @@
+<%- include('partials/header') %>
+<h1>Progress calculator</h1>
+<%- include('partials/errors') %>
+<form method="get" action="/calculator">
+  <% [['goalAmount','Goal amount','number',1],['collectedAmount','Collected amount','number',0],['startDate','Start date','date'],['endDate','End date','date'],['todayDate',"Today's date",'date']].forEach(([name, label, type, min]) => { %>
+    <label><%= label %>
+      <input name="<%= name %>" type="<%= type %>" value="<%= values[name] || '' %>" required <% if (type === 'number') { %>min="<%= min %>" max="1000000000" step="0.01"<% } %>>
+    </label>
+  <% }) %>
+  <button>Calculate</button>
+</form>
+<% if (result) { %>
+  <h2>Status: <%= result.status %></h2>
+  <p>Progress: <%= result.progressPercent %>% · Days left: <%= result.daysLeft %> · Needed per day: <%= result.requiredDailyAmount %></p>
+<% } %>
+<%- include('partials/footer') %>

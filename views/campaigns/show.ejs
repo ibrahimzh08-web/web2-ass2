@@ -1,0 +1,11 @@
+<%- include('../partials/header') %>
+<% if (locals.msg) { %><p class="msg">Campaign <%= msg %></p><% } %>
+<h1><%= item.title %></h1>
+<% ['category','goalAmount','currency','startDate','endDate','status'].forEach((f) => { %>
+  <p><strong><%= f %>:</strong> <%= item[f] %></p>
+<% }) %>
+<p><a href="/campaigns/<%= item.id %>/edit">Edit</a></p>
+<form method="post" action="/campaigns/<%= item.id %>/delete" onsubmit="return confirm('Delete this campaign?')">
+  <button>Delete</button>
+</form>
+<%- include('../partials/footer') %>

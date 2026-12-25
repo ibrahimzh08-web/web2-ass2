@@ -1,0 +1,18 @@
+<%- include('../partials/header') %>
+<h1><%= item ? 'Edit campaign' : 'New campaign' %></h1>
+<%- include('../partials/errors') %>
+<form method="post" action="<%= item ? '/campaigns/' + item.id : '/campaigns' %>">
+  <label>Title <input name="title" required minlength="2" maxlength="200" value="<%= values.title || '' %>"></label>
+  <label>Goal amount <input name="goalAmount" type="number" required min="1" max="1000000000" step="0.01" value="<%= values.goalAmount || '' %>"></label>
+  <label>Start date <input name="startDate" type="date" required value="<%= values.startDate || '' %>"></label>
+  <label>End date <input name="endDate" type="date" required value="<%= values.endDate || '' %>"></label>
+  <% [['category','Category',['education','health','environment','animals','social']],['currency','Currency',['KZT','USD','EUR','RUB']],['status','Status',['planned','active','completed']]].forEach(([name, label, options]) => { %>
+    <label><%= label %>
+      <select name="<%= name %>" required>
+        <% options.forEach((o) => { %><option <%= values[name] === o ? 'selected' : '' %>><%= o %></option><% }) %>
+      </select>
+    </label>
+  <% }) %>
+  <button>Save</button>
+</form>
+<%- include('../partials/footer') %>
