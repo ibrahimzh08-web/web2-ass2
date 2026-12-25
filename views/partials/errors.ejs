@@ -1,0 +1,3 @@
+<% if (Object.keys(errors).length) { %>
+  <ul class="errors"><% Object.values(errors).forEach((e) => { %><li><%= e %></li><% }) %></ul>
+<% } %>

@@ -1,0 +1,24 @@
+<%- include('../partials/header') %>
+<h1>Campaigns</h1>
+<% if (locals.msg) { %><p class="msg">Campaign <%= msg %></p><% } %>
+<%- include('../partials/errors') %>
+<form method="get" action="/campaigns">
+  <label>Search <input name="q" maxlength="100" value="<%= values.q || '' %>"></label>
+  <% [['category','Category',['education','health','environment','animals','social']],['sort','Sort by',['title','goalAmount','startDate','endDate']],['order','Order',['asc','desc']]].forEach(([name, label, options]) => { %>
+    <label><%= label %>
+      <select name="<%= name %>">
+        <option value="">default</option>
+        <% options.forEach((o) => { %><option <%= values[name] === o ? 'selected' : '' %>><%= o %></option><% }) %>
+      </select>
+    </label>
+  <% }) %>
+  <button>Apply</button>
+</form>
+<p><a href="/campaigns/new">+ New campaign</a></p>
+<ul>
+  <% items.forEach((i) => { %>
+    <li><a href="/campaigns/<%= i.id %>"><%= i.title %></a> · <%= i.category %> · <%= i.goalAmount %> <%= i.currency %> · <%= i.status %></li>
+  <% }) %>
+</ul>
+<% if (!items.length) { %><p>No campaigns found.</p><% } %>
+<%- include('../partials/footer') %>

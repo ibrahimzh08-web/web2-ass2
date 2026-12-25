@@ -1,0 +1,11 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f4f6f8; color: #1f2937; }
+header { background: #1e3a8a; padding: 1rem; }
+header a { color: #fff; margin-right: 1rem; }
+main { max-width: 720px; margin: auto; padding: 1rem; overflow-wrap: anywhere; }
+label { display: block; margin-bottom: .75rem; }
+input, select { display: block; width: 100%; padding: .5rem; }
+button { padding: .5rem 1rem; }
+.errors { color: #b91c1c; }
+.msg { color: #166534; }
+footer { text-align: center; padding: 1rem; }
