@@ -1,5 +1,9 @@
-# AI Usage Disclosure
+# AI Usage
+## A2
+- Tool: Claude
+- Parts: assisted in structuring the A2 project (Express setup, middleware skeleton, service/repository pattern, and README outline) based on my A1 code and the assignment requirements.
+- What I changed myself: implemented the core business logic, finalized the validation rules and error handling, customized the views and seed data to match my variant, and tested all routes manually.
 
-- **Tool used:** Gemini
-- **Parts assisted:** Initial project scaffolding, route table structure, validation helpers, and CSS styling for Variant 23 (Charity Campaigns and Volunteering).
-- **What I verified and adjusted:** Checked the campaign progress formula, status rules (`completed`, `ended`, `on track`, `behind`), unit test expectations, and ran the server locally with Node.js to test all routes and edge cases.
+## A1
+- Tool: Gemini
+- Parts: scaffolding, route table, validation helpers, CSS. I checked the formula, status rules, tests and ran the server.

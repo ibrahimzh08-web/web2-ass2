@@ -1,29 +1,33 @@
-# WT2 Assignment 1 — Charity Campaign Progress Calculator
+# WT2 A2: Charity Campaigns (Variant 23)
+Ibrahim Zhumagali, 253194
 
-- **Student:** Ibrahim Zhumagali (`253194`)
-- **Variant:** 23 — Charity Campaigns and Volunteering
+## Run
+    npm install
+    npm test
+    npm start        # http://localhost:3000, PORT is optional
 
-## How to Run
-```bash
-npm test
-npm start
-```
-Server runs on `http://localhost:3000` (configurable via `PORT` environment variable).
-
-## Endpoints
-| Method | Path | Description |
+## Routes
+| Method | Path | Purpose |
 |---|---|---|
-| GET | `/` | Calculation form |
-| GET | `/style.css` | Stylesheet |
-| POST | `/calculate` | Validates form body, calculates, saves to history, returns HTML |
-| GET | `/api/calculate` | Same calculation via query string, returns JSON |
-| GET | `/api/history?limit=20` | Returns recent calculations (newest first) |
-| DELETE | `/api/history` | Clears history (204 No Content) |
-| GET | `/api/history.csv` | Downloads history as CSV |
-| GET | `/about` | Student and variant info |
+| GET | /, /about | Home, student info |
+| GET | /campaigns?q=&category=&sort=&order= | List |
+| GET | /campaigns/new, /campaigns/:id, /campaigns/:id/edit | Form, details, edit |
+| POST | /campaigns, /campaigns/:id, /campaigns/:id/delete | Create, update, delete (303) |
+| GET | /calculator | A1 calculator |
+| GET | /api/campaigns, /api/campaigns/:id, /api/calculate | JSON |
+
+## Business rules (service layer)
+- Title is unique (409).
+- A completed campaign cannot be reopened (409).
+- End date must be after start date (400).
 
 ## Decisions
-- Used CommonJS and built-in Node.js modules only (`http`, `fs/promises`, `crypto`, `node:test`).
-- Used a `Map` route table to handle routing, `404`, and `405` cleanly in one place.
-- Kept `lib/calculator.js` pure (no I/O) so it can be unit-tested and reused in later assignments.
-- Serialized writes to `data/history.json` with a promise queue to prevent race conditions.
+Layers are route, controller, service and repository, so A3 can replace only the data layer. One schema is used for create and update. One error handler serves HTML and JSON. Writes go through a queue so parallel requests do not lose data.
+
+## Screenshots
+Add to docs/: list with filters, form with errors, details, 404, script test.
+![List](docs/list.png)
+![Details](docs/details.png)
+![Errors](docs/errors.png)
+![404](docs/404.png)
+![XSS test](docs/xss.png)
